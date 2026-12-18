@@ -1,43 +1,40 @@
-# 📝 Anotações de Estudo - Git, MongoDB e Docker
+# 📝 Manuais de Estudo — Git, Docker e MongoDB
 
-Este repositório contém minhas anotações pessoais sobre **Git**, **MongoDB** e **Docker**, baseadas em cursos e pesquisas.
+Este repositório reúne três manuais práticos, **do básico ao avançado**, escritos em português e organizados em níveis progressivos.
 
-## 📂 Conteúdo
+## 📂 Manuais
 
-### 1. **Anotações de MongoDB**  
-   - Comandos essenciais e exemplos práticos
-   - Aprendizados do curso no youtube chamado [Bro Code](https://www.youtube.com/watch?v=c2M-rlkkT5o&t=3430s)
-   - Tópicos:
-     - CRUD (create, read, update, delete)
-     - Operadores de consulta ($set, $push, etc.)
-     - Aggregation Pipeline
-     - Índices e performance
+### 🌿 [Git e GitHub](./Git%20e%20GitHub/README.md)
+- Fundamentos: as três áreas, ciclo `add` → `commit`, histórico e `.gitignore`
+- Remotos: SSH, `clone`, `push`, `pull`, `fetch`
+- Branches, merge, conflitos e Pull Requests
+- Desfazendo coisas: `restore`, `reset`, `revert`, `amend`
+- Intermediário: `stash`, `rebase`, `cherry-pick`, tags e commits semânticos
+- Avançado: rebase interativo, `reflog`, `bisect`, fluxos de trabalho, hooks, GitHub Actions e GitHub CLI
 
-### 2. **Cheat Sheet de Git**  
-   - Comandos básicos e avançados
-   - Fluxo de trabalho (branching, push, pull)
-   - Resolução de conflitos
-   - Comandos úteis do terminal
+### 🐳 [Docker](./Docker/README.md)
+- Fundamentos: contêiner × VM, imagens, contêineres e registries
+- `docker run` e gerenciamento de contêineres e imagens
+- Dockerfile, camadas, cache, `.dockerignore`, `CMD` × `ENTRYPOINT`
+- Volumes e redes
+- Docker Compose (exemplo completo com API + MongoDB, ambiente de dev com hot reload)
+- Avançado: multi-stage builds, otimização, segurança, healthchecks, registries, buildx, debug, CI/CD e orquestração
 
-### 3. Anotações de Docker
-   - Comandos principais do Docker
-   - Resumos sobre tópicos importantes para desenvolvedores
-   - Tópicos:
-       - Conceitos básicos de contêineres e imagens
-       - Dockerfile e construção de imagens
-       - Gerenciamento de contêineres (criação, execução, parada)
-       - Redes e volumes no Docker
-       - Docker Compose para orquestração de múltiplos contêineres
+### 🍃 [MongoDB](./MongoDB/README.md)
+- Fundamentos: documentos, BSON, SQL × MongoDB e instalação
+- CRUD completo
+- Operadores de consulta e de atualização (incluindo arrays e operadores posicionais)
+- Índices, `explain()` e regra ESR
+- Aggregation Pipeline (`$group`, `$lookup`, `$facet`, `$setWindowFields`...)
+- Modelagem de dados e padrões de schema
+- Avançado: validação, transações, replica sets, sharding, segurança, backup, change streams e uso com Node.js
 
-### 4. **Guia Profissional**  
-   - Boas práticas com Git
-   - Padrões de commit semântico
-   - Otimização de queries no MongoDB
-   - Modelagem de dados
+## 🚀 Como usar
 
-## 🚀 Como Usar  
-- Você pode **visualizar e copiar** os comandos diretamente aqui no GitHub, abrindo qualquer arquivo `.txt`
-- Para os guias completos, **baixe os PDFs** disponíveis na pagina inicial
-- Ou clone o repositório:  
-  ```bash
-  git clone https://github.com/luchersou/docker-git-mongodb-notes.git
+- Leia os manuais direto no GitHub: cada pasta tem um `README.md` com índice clicável.
+- Siga os níveis em ordem; cada um assume o anterior.
+- Ou clone o repositório:
+
+```bash
+git clone https://github.com/luchersou/docker-git-mongodb-notes.git
+```
